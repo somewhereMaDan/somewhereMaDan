@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 174" width="800" height="174" role="img" aria-labelledby="title desc">
+  <title id="title">C++ load test at five submissions per second</title>
+  <desc id="desc">In this test the 95th percentile latency was 9 seconds with fresh containers and 2.5 seconds with a warm pool, about 72 percent lower.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.9" fill="#263950"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="174" rx="12" fill="#0d1929"/>
+  <rect width="800" height="174" rx="12" fill="url(#dots)"/>
+  <g font-family="system-ui, sans-serif" font-size="22" fill="#f0f6fc">
+    <text x="28" y="39" font-weight="650">C++ load test</text>
+    <text x="212" y="39" fill="#c0cfdf">5 submissions / second</text>
+    <path stroke="#33465b" d="M28 57H562M590 23V151"/>
+    <text x="28" y="95">Fresh</text>
+    <text x="28" y="142">Warm pool</text>
+    <rect x="180" y="77" width="306" height="20" rx="3" fill="#91a9ca"/>
+    <rect x="180" y="124" width="85" height="20" rx="3" fill="#63e1c6"/>
+    <text x="501" y="95" font-weight="650">9 s</text>
+    <text x="280" y="142" font-weight="650" fill="#74ead1">2.5 s</text>
+    <g text-anchor="middle">
+      <text x="695" y="80" font-size="50" font-weight="700" fill="#74ead1">72%</text>
+      <text x="695" y="114" font-size="21">lower p95</text>
+      <text x="695" y="140" font-size="21">latency</text>
+    </g>
+  </g>
+</svg>
