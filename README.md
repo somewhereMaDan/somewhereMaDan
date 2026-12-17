@@ -4,7 +4,7 @@ I’m a backend engineer in Bengaluru. I build concurrent services in **Java and
 
 ## [spring-RCE](https://github.com/somewhereMaDan/spring-RCE) · Code execution engine
 
-I built a service that runs Python, Java, and C++ in Docker. For C++, I keep one container ready per worker thread. In [my load test](https://github.com/somewhereMaDan/spring-RCE/commit/0fa888f499c0a1d21c93d08240fd8df05ee3be1e) at five jobs per second, that brought **p95 latency down from 9 s to 2.5 s**.
+I built a service that runs Python, Java, and C++ in Docker. For C++, I keep one container ready per worker thread. In [my load test](https://github.com/somewhereMaDan/spring-RCE/commit/0fa888f499c0a1d21c93d08240fd8df05ee3be1e) at five jobs per second, that brought **p95 latency down from 9 s to 2.5 s** for 300 req/m.
 
 [![C++ load test at 5 submissions per second. Fresh containers took 9 seconds at p95 and the warm pool took 2.5 seconds, about 72% lower.](latency.svg)](https://github.com/somewhereMaDan/spring-RCE/commit/0fa888f499c0a1d21c93d08240fd8df05ee3be1e)
 
