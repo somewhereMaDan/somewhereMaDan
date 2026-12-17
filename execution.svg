@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 144" width="800" height="144" role="img" aria-labelledby="title desc">
+  <title id="title">How spring-RCE runs a job</title>
+  <desc id="desc">The Spring Boot API sends a job to Redis Streams. Six worker threads per worker service consume jobs and run them in Docker containers.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="0.85" fill="#263950"/></pattern>
+    <g id="box" stroke-linejoin="round">
+      <path d="M0 -11 11 -5V7L0 13 -11 7V-5Z" fill="#122d38"/>
+      <path d="M-11 -5 0 1 11 -5M0 1V13"/>
+    </g>
+    <g id="arrow" stroke="#75e1cf" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -4 0 0 -5 4"/></g>
+  </defs>
+  <rect width="800" height="144" rx="12" fill="#0d1929"/>
+  <rect width="800" height="144" rx="12" fill="url(#grid)"/>
+  <g fill="none" stroke="#4e738e" stroke-width="1.6">
+    <path d="M125 55H249M346 55H385M605 55H664"/>
+    <path d="M385 55C420 55 410 20 443 20H548C581 20 570 55 605 55M385 55C420 55 410 34 443 34H548C581 34 570 55 605 55M385 55C420 55 410 48 443 48H548C581 48 570 55 605 55M385 55C420 55 410 62 443 62H548C581 62 570 55 605 55M385 55C420 55 410 76 443 76H548C581 76 570 55 605 55M385 55C420 55 410 90 443 90H548C581 90 570 55 605 55"/>
+  </g>
+  <g stroke="#75e1cf" stroke-width="2" fill="#122d38">
+    <rect x="65" y="34" width="60" height="42" rx="7"/>
+    <path d="m80 47 9 8 -9 8m16 0h13" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="258" y="39" width="16" height="32" rx="4"/>
+    <rect x="282" y="39" width="16" height="32" rx="4"/>
+    <rect x="306" y="39" width="16" height="32" rx="4"/>
+    <rect x="330" y="39" width="16" height="32" rx="4" fill="#75e1cf"/>
+    <use xlink:href="#box" x="677" y="40"/><use xlink:href="#box" x="705" y="40"/><use xlink:href="#box" x="733" y="40"/>
+    <use xlink:href="#box" x="677" y="69"/><use xlink:href="#box" x="705" y="69"/><use xlink:href="#box" x="733" y="69"/>
+  </g>
+  <g stroke="#75e1cf" stroke-width="6" stroke-linecap="round">
+    <path d="M478 20h18M517 34h16M456 48h16M501 62h16M485 76h16M528 90h16"/>
+  </g>
+  <use xlink:href="#arrow" x="246" y="55"/><use xlink:href="#arrow" x="378" y="55"/><use xlink:href="#arrow" x="656" y="55"/>
+  <g text-anchor="middle" fill="#f0f6fc" font-family="system-ui, sans-serif" font-size="19" font-weight="600">
+    <text x="95" y="121">Runs API</text>
+    <text x="302" y="121">Redis Streams</text>
+    <text x="496" y="121">6 threads</text>
+    <text x="705" y="121">Docker</text>
+  </g>
+</svg>
